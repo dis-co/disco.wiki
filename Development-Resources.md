@@ -6,3 +6,13 @@
   * [Concurrency](https://fsharpforfunandprofit.com/posts/concurrency-intro/)
   * [Actors in FSharp](https://fsharpforfunandprofit.com/posts/concurrency-actor-model/)
   * [Asynchronous Programming](https://fsharpforfunandprofit.com/posts/concurrency-async-and-parallel/)
+* The FSharp [WikiBook](https://en.wikibooks.org/wiki/F_Sharp_Programming) also has some useful information
+
+## Fable & Elmish
+
+* [Fable Elmish](https://fable-elmish.github.io/elmish/) is the framework the DiSCo front end is written in 
+
+## Serialization
+
+* [Flatbuffers](google.github.io/flatbuffers/) are the binary serialization format used for communication between browser, service and clients
+* [Yaml](http://yaml.org/) is used for persisting data to disk in a human-friendly format
