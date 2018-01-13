@@ -16,3 +16,14 @@
 
 * [Flatbuffers](google.github.io/flatbuffers/) are the binary serialization format used for communication between browser, service and clients
 * [Yaml](http://yaml.org/) is used for persisting data to disk in a human-friendly format
+
+## Raft
+
+* [Raft](https://raft.github.io/) is the consensus algorithm at the heart of DiSCo. 
+
+## Disruptor
+
+* [LMAX Disruptor](https://lmax-exchange.github.io/disruptor/) describes the approach taken to the central event processing pipeline inside of DiSCo. 
+* [Disruptor .NET](https://github.com/disruptor-net/Disruptor-net) is the port of the Java library used in DiSCo
+
+ 
