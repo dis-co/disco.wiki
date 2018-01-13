@@ -1,3 +1,8 @@
+## General Concepts
+
+* [Actors](https://en.wikipedia.org/wiki/Actor_model) are used extensively throughout the application, even though they are not employed to the extend they are used in Erlang (e.g. with actor networks, monitoring processes etc.)
+* [Reader/Writer/State Monads](http://tomasp.net/blog/2014/update-monads/) explains some of the ideas behind the [RaftMonad](https://github.com/dis-co/disco/blob/master/src/Disco/Disco/Raft/Types.fs#L695) at the heart of Raft subsystem 
+
 ## FSharp
 
 * [FSharp For Fun And Profit](https://fsharpforfunandprofit.com/) is a great site for learning about the language and idiomatic coding in F#. In particular, the following series are useful to get started:
